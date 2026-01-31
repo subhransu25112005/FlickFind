@@ -6,9 +6,7 @@ It offers genre-based filtering, intelligent sorting, pagination, and a cinemati
 Discover. Decide. Watch.
 
 🚀 Live Preview
-
-(Optional – add later when deployed)
-https://your-app-link-here
+https://flickfindgit.streamlit.app/
 
 🧠 Problem Statement
 
