@@ -176,9 +176,7 @@ This project is open-source and available for educational use.
 
 👨‍💻 Author
 
-Subhranshu Nanda
-2nd-year Computer Science student
-Passionate about full-stack development, APIs, and UI design.
+Subhranshu Nanda :)
 
 ⭐ Support
 
